@@ -1,0 +1,15 @@
+### 메모 모델
+class: Memo
+table: memo
+
+fields:
+  ### 제목
+  title: String
+  ### 내용
+  content: String
+  ### 생성일시
+  createdAt: DateTime?
+  ### 수정일시
+  updatedAt: DateTime?
+
+

@@ -1,0 +1,8 @@
+greeting:
+  - hello:
+memo:
+  - getMemos:
+  - createMemo:
+  - updateMemo:
+  - deleteMemo:
+  - getMemo:
